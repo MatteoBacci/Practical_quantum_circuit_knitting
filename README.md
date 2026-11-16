@@ -13,7 +13,7 @@ We argue that the template can be kept during the pulse optimization as well, bu
 ## Required dependencies
 1. Python: we are unsure which is the lowest compatible version. We used 3.12.12.
 2. Qiskit: we are unsure which is the lowest compatible version. We used 2.6.2.
-3. Not Windows: the precision of ```process_time()``` rises from microseconds to milliseconds on Windows https://github.com/python/cpython/issues/135304. We used Linux. For Windows user, we suggest to change the clock to ```perf_counter()``` at line 63, although it is just a global clock which accounts sleep times too.
+3. Not Windows: the precision of ```process_time()``` rises from microseconds to milliseconds on Windows https://github.com/python/cpython/issues/135304. We used Linux. For Windows users, we suggest to change the clock to ```perf_counter()``` at line 63, although it is just a global clock which accounts sleep times too; this should affect these results in a negligible way only.
 
 ## References
 
