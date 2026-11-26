@@ -1,0 +1,8 @@
+authors:
+- family-names: "Bacci"
+  given-names: "Matteo"
+message: "If you use this software, please cite it using these metadata."
+title: "Trial"
+cff-version: 1.2.0
+license: MIT
+version: 1.0.0
