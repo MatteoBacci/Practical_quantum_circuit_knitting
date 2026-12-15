@@ -1,8 +1,24 @@
-authors:
-- family-names: "Bacci"
-  given-names: "Matteo"
-message: "This is not a library, but rather some code to prove some benchmarks. If you want to cite it, please cite the article it is part of. In this metadata, the purpose of this script is written as title"
-title: "Binding mp-endpoints with Qiskit"
 cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Binding mp-endpoints with Qiskit"
+abstract: "Benchmark scripts for the template-compilation results of the article below. Not a library; frozen at the version used in the article."
+type: software
+authors:
+  - family-names: "Bacci"
+    given-names: "Matteo"
+    affiliation: "University of Jyväskylä"
+    orcid: "https://orcid.org/0009-0002-4896-2068"
 license: MIT
 version: 1.0.0
+date-released: "2026-12-15"
+repository-code: "https://github.com/MatteoBacci/Practical_quantum_circuit_knitting"
+preferred-citation:
+  type: article
+  title: "Practical quantum circuit knitting: fewer cuts, faster compilation, and optimal techniques"
+  authors:
+    - family-names: "Bacci"
+      given-names: "Matteo"
+  year: 2026
+  journal: "arXiv preprint"
+  doi: ""
+  url: ""
