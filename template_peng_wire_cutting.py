@@ -136,7 +136,7 @@ ROTATE_TO_Z = {"Z": [], "X": ["h"], "Y": ["sdg", "h"]}
 # Each state is prepared in |0>, we achieve the rest by rotating it
 PREPARE = {"0": [], "1": ["x"], "+": ["h"], "-": ["x", "h"], "+i": ["h", "s"], "-i": ["h", "sdg"]}
 
-# The 16 terms need only 9 different circuits: 3 upstream, one per measurement
+# Only 9 different circuits: 3 upstream, one per measurement
 # basis, and 6 downstream, one per prepared state. The states 0 and 1 serve the
 # I terms and the Z terms alike: it is the same circuit, so it is built and compiled once.
 BASES = list(ROTATE_TO_Z)        # Z, X, Y
