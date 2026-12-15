@@ -1,8 +1,9 @@
 authors:
 - family-names: "Bacci"
   given-names: "Matteo"
-message: "If you use this software, please cite it using these metadata."
-title: "Binding mp-endpoints with Qiskit"
+message: "This is not a library, but rather some code to prove some benchmarks. If you want to cite it, please cite the article it is part of."
+purpose: "Binding mp-endpoints with Qiskit"
+article_it_is_from: "Practical quantum circuit knitting: fewer cuts, faster compilation, and optimal techniques"
 cff-version: 1.2.0
 license: MIT
 version: 1.0.0
