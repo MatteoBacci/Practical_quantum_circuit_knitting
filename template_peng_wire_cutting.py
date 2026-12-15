@@ -60,7 +60,7 @@ from qiskit.transpiler.passes import Optimize1qGatesDecomposition
 OPT_LEVEL = 3
 SEED = 11
 ROUNDS = 100     # timed rounds; every task runs once per round (at least ROUNDS = 6 for the confidence interval)
-CLOCK = time.process_time   # time.process_time is the alternative: the time the process
+CLOCK = time.process_time   # time.perf_counter is the alternative: the time the process
                             # spent computing, not counting moments when the system paused it.
                             # wall clock is the alternative that counts the time actually elapsed.
 SHOTS = None    # None: exact probabilities.   Specific_number: sampled counts
